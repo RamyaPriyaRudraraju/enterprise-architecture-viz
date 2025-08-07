@@ -1,0 +1,19 @@
+Level,Layer,Entity,Attributes,Data Types,PK or FK,Sample Values,FK Integration
+Strategic,HR Strategy & Culture Layer,HR Strategy,hr_strategy_id,string,PK,HRS-001,Strategic Plan
+Strategic,HR Strategy & Culture Layer,HR Strategy,strategic_plan_id,string,FK,SP-001,Strategic Plan
+Strategic,HR Strategy & Culture Layer,HR Strategy,people_vision,string,,Top Talent Destination,Strategic Plan
+Strategic,HR Strategy & Culture Layer,HR Strategy,strategic_priorities,text,,Engagement,Strategic Plan
+Strategic,HR Strategy & Culture Layer,Cultural Framework,culture_framework_id,string,PK,CFR-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Cultural Framework,hr_strategy_id,string,FK,HRS-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Cultural Framework,culture_elements,text,,Innovation,Collaboration,HR Strategy
+Strategic,HR Strategy & Culture Layer,Employee Value Proposition,evp_id,string,PK,EVP-001,Cultural Framework
+Strategic,HR Strategy & Culture Layer,Employee Value Proposition,culture_framework_id,string,FK,CFR-001,Cultural Framework
+Strategic,HR Strategy & Culture Layer,Employee Value Proposition,value_drivers,text,,Growth,Impact,Compensation,Cultural Framework
+Strategic,HR Strategy & Culture Layer,Diversity & Inclusion,di_id,string,PK,DI-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Diversity & Inclusion,hr_strategy_id,string,FK,HRS-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Diversity & Inclusion,di_strategy,text,,50% Women Leaders,HR Strategy
+Strategic,HR Strategy & Culture Layer,Diversity & Inclusion,metrics,text,,40% by 2030,HR Strategy
+Strategic,HR Strategy & Culture Layer,Organizational Design,org_design_id,string,PK,OD-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Organizational Design,hr_strategy_id,string,FK,HRS-001,HR Strategy
+Strategic,HR Strategy & Culture Layer,Organizational Design,structure,text,,Flat Hierarchy,HR Strategy
+Strategic,HR Strategy & Culture Layer,Organizational Design,roles,text,,Cross-functional,HR Strategy 

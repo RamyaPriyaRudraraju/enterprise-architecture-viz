@@ -1,0 +1,72 @@
+{
+  "template": "enterprise-architecture-template",
+  "format": "ER Diagram Format",
+  "description": "Template for Enterprise Architecture ER Diagram format",
+  "columns": [
+    "Level",
+    "Layer", 
+    "Entity",
+    "Attributes",
+    "Sample Values",
+    "FK Integration"
+  ],
+  "sample_data": [
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer",
+      "Entity": "Enterprise Vision",
+      "Attributes": "vision_id (PK)",
+      "Sample Values": "VIS-001",
+      "FK Integration": "→ Strategic Foundation"
+    },
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer", 
+      "Entity": "Enterprise Vision",
+      "Attributes": "strategic_dna_code",
+      "Sample Values": "Vision-001",
+      "FK Integration": ""
+    },
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer",
+      "Entity": "Enterprise Vision", 
+      "Attributes": "vision_statement",
+      "Sample Values": "Global Enterprise AI Leader",
+      "FK Integration": ""
+    },
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer",
+      "Entity": "Enterprise Mission",
+      "Attributes": "mission_id (PK)",
+      "Sample Values": "MIS-001", 
+      "FK Integration": "→ Enterprise Vision"
+    },
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer",
+      "Entity": "Enterprise Mission",
+      "Attributes": "mission_statement", 
+      "Sample Values": "Transform Enterprise Operations",
+      "FK Integration": ""
+    },
+    {
+      "Level": "Strategic",
+      "Layer": "Vision & Mission Layer",
+      "Entity": "Stakeholder Value",
+      "Attributes": "stakeholder_id (PK)",
+      "Sample Values": "STV-001",
+      "FK Integration": "→ Enterprise Mission"
+    }
+  ],
+  "instructions": [
+    "1. Use the exact column headers: Level, Layer, Entity, Attributes, Sample Values, FK Integration",
+    "2. Each entity can have multiple rows (one for each attribute)",
+    "3. Primary keys should be marked with (PK)",
+    "4. Foreign keys should be marked with (FK)",
+    "5. FK Integration should use arrow notation (→) to show relationships",
+    "6. Level should be one of: Strategic, Tactical, Operational, Support",
+    "7. Layer should describe the architectural layer"
+  ]
+} 

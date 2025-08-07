@@ -1,0 +1,45 @@
+# ER Diagram Excel Template Structure
+
+This file represents the expected Excel format for ER diagram data.
+
+## Column Headers:
+- EntityID: Unique identifier for each entity
+- EntityName: Name of the entity
+- EntityType: Type of entity (e.g., "Table", "View", "Entity")
+- Layer: Strategic, Tactical, Operational, Support
+- Domain: Business, Technology, Data, Security, Application
+- ParentID: Reference to parent entity (for relationships)
+- Description: Entity description
+- Status: Active, Planning, Deprecated
+- Criticality: High, Medium, Low
+- Complexity: Very High, High, Medium, Low, Very Low
+- LifecycleStage: Planning, Active, Deprecated
+- Owner: Entity owner
+- Department: Associated department
+- Stakeholders: Comma-separated stakeholders
+- Technology: Technology stack
+- Version: Version number
+- LastModified: Last modification date
+- BusinessFunction: Business function
+- BusinessCapability: Business capability
+- DataClassification: Data classification level
+- AnnualCost: Annual cost
+- MaintenanceCost: Maintenance cost
+- ComplexityScore: Complexity score
+- Dependencies: Comma-separated dependencies
+- Dependents: Comma-separated dependents
+- Interfaces: Comma-separated interfaces
+- Tags: Comma-separated tags
+- Categories: Comma-separated categories
+- PositionX: X position for visualization
+- PositionY: Y position for visualization
+- CustomField1: Custom field 1
+- CustomField2: Custom field 2
+- CustomField3: Custom field 3
+- Notes: Additional notes
+
+## Sample Data:
+EntityID,EntityName,EntityType,Layer,Domain,ParentID,Description,Status,Criticality,Complexity,LifecycleStage,Owner,Department,Stakeholders,Technology,Version,LastModified,BusinessFunction,BusinessCapability,DataClassification,AnnualCost,MaintenanceCost,ComplexityScore,Dependencies,Dependents,Interfaces,Tags,Categories,PositionX,PositionY,CustomField1,CustomField2,CustomField3,Notes
+EA-001,Enterprise Vision,Entity,Strategic,BUSINESS,,Global Enterprise Vision Statement,Active,High,Medium,Planning,John Doe,IT,CEO,CTO,Enterprise Architecture Framework,1.0,2025-01-01,Strategic Planning,Enterprise Strategy,Internal,100000,50000,7,,,Vision API,Strategic,100,100,Executive Sponsor,Board Approved,Strategic Foundation
+EA-002,Enterprise Mission,Entity,Strategic,BUSINESS,EA-001,Transform Enterprise Operations,Active,High,Medium,Planning,Jane Smith,IT,CEO,CTO,Enterprise Architecture Framework,1.0,2025-01-01,Strategic Planning,Enterprise Strategy,Internal,100000,50000,7,EA-001,,Mission API,Strategic,400,100,Executive Sponsor,Board Approved,Strategic Foundation
+EA-003,Stakeholder Value,Entity,Strategic,BUSINESS,EA-002,Sustainable Growth and Value Creation,Active,High,Medium,Planning,Bob Johnson,IT,CEO,CTO,Enterprise Architecture Framework,1.0,2025-01-01,Strategic Planning,Enterprise Strategy,Internal,100000,50000,7,EA-002,,Value API,Strategic,700,100,Executive Sponsor,Board Approved,Strategic Foundation 

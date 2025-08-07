@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Rendering Test</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .success { color: #059669; }
+        .error { color: #dc2626; }
+        .info { color: #3b82f6; }
+        pre {
+            background: #f3f4f6;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>🔗 Relationship Rendering Test</h1>
+    
+    <div class="test-section">
+        <h2>📊 Test Data</h2>
+        <p>This test verifies that relationship lines are being rendered correctly in the ER Diagram.</p>
+        
+        <h3>Expected Behavior:</h3>
+        <ul>
+            <li>✅ Entities should be displayed as boxes</li>
+            <li>✅ Relationship lines should connect related entities</li>
+            <li>✅ Lines should be thin, solid, gray (#6b7280)</li>
+            <li>✅ Arrows should point FROM source TO target entity</li>
+            <li>✅ No labels on relationship lines</li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>🧪 Test Steps</h2>
+        <ol>
+            <li>Open <a href="http://localhost:5173" target="_blank">http://localhost:5173</a></li>
+            <li>Upload a sample Excel file with FK relationships</li>
+            <li>Switch to "Architecture" view</li>
+            <li>Check if relationship lines are visible</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>📋 Sample Excel Format</h2>
+        <p>Use this format for testing:</p>
+        <pre>
+Level,Layer,Entity,Attributes,PK or FK,Sample Values,FK Integration
+Strategic,Business,User,id,PK,1,
+Strategic,Business,User,name,FK,John Doe,User -> Profile
+Strategic,Business,Profile,id,PK,1,
+Strategic,Business,Profile,user_id,FK,1,Profile -> User
+        </pre>
+    </div>
+
+    <div class="test-section">
+        <h2>🔍 Debug Information</h2>
+        <p>Check the browser console for:</p>
+        <ul>
+            <li>Relationship parsing logs</li>
+            <li>Entity conversion logs</li>
+            <li>Rendering errors</li>
+        </ul>
+    </div>
+
+    <script>
+        console.log('🧪 Relationship Rendering Test Loaded');
+        console.log('📊 Check http://localhost:5173 for the application');
+        
+        // Test if we can access the application
+        fetch('http://localhost:5173')
+            .then(response => {
+                if (response.ok) {
+                    console.log('✅ Application is running on localhost:5173');
+                } else {
+                    console.log('⚠️ Application responded with status:', response.status);
+                }
+            })
+            .catch(error => {
+                console.log('❌ Cannot connect to application:', error.message);
+            });
+    </script>
+</body>
+</html> 

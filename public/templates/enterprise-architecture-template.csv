@@ -1,0 +1,19 @@
+Level,Layer,Entity,Attributes,Sample Values,FK Integration
+Strategic,Vision & Mission Layer,Enterprise Vision,vision_id (PK),VIS-001,→ Strategic Foundation
+Strategic,Vision & Mission Layer,Enterprise Vision,strategic_dna_code,Vision-001,
+Strategic,Vision & Mission Layer,Enterprise Vision,vision_statement,Global Enterprise AI Leader,
+Strategic,Vision & Mission Layer,Enterprise Vision,time_horizon,10 Years,
+Strategic,Vision & Mission Layer,Enterprise Vision,board_approval_date,2 years from now,
+Strategic,Vision & Mission Layer,Enterprise Vision,ceo_owner,Chief Executive,
+Strategic,Vision & Mission Layer,Enterprise Mission,mission_id (PK),MIS-001,→ Enterprise Vision
+Strategic,Vision & Mission Layer,Enterprise Mission,strategic_dna_code,Vision.Mission-001,
+Strategic,Vision & Mission Layer,Enterprise Mission,vision_id (FK),VIS-001,
+Strategic,Vision & Mission Layer,Enterprise Mission,mission_statement,Transform Enterprise Operations,
+Strategic,Vision & Mission Layer,Enterprise Mission,target_market,Global Fortune 2000,
+Strategic,Vision & Mission Layer,Enterprise Mission,unique_value_prop,End-to-end AI Platform,
+Strategic,Vision & Mission Layer,Stakeholder Value,stakeholder_id (PK),STV-001,→ Enterprise Mission
+Strategic,Vision & Mission Layer,Stakeholder Value,strategic_dna_code,Vision.Stakeholder-001,
+Strategic,Vision & Mission Layer,Stakeholder Value,mission_id (FK),MIS-001,
+Strategic,Vision & Mission Layer,Stakeholder Value,value_proposition,Sustainable Growth,
+Strategic,Vision & Mission Layer,Stakeholder Value,primary_stakeholder,Shareholders,
+Strategic,Vision & Mission Layer,Stakeholder Value,value_metrics,ROI Market Cap ESG, 

@@ -1,0 +1,24 @@
+Level,Layer,Entity,Attributes,Sample Values,FK Integration
+Strategic,BUSINESS,Strategic Plan,plan_id (PK),STRAT-001,
+Strategic,BUSINESS,Strategic Plan,plan_name,Enterprise Transformation Plan,
+Strategic,BUSINESS,Strategic Plan,plan_description,Comprehensive enterprise-wide strategic transformation,
+Strategic,BUSINESS,Strategic Plan,timeframe,5 Years,
+Strategic,BUSINESS,Strategic Plan,owner,Chief Strategy Officer,
+Strategic,BUSINESS,HR Strategy,hr_strategy_id (PK),HR-STRAT-001,Strategic Plan
+Strategic,BUSINESS,HR Strategy,strategic_dna_code,HR.Strategy-001,Strategic Plan
+Strategic,BUSINESS,HR Strategy,strategy_statement,Transform HR Operations with AI,Strategic Plan
+Strategic,BUSINESS,HR Strategy,time_horizon,5 Years,Strategic Plan
+Strategic,BUSINESS,HR Strategy,board_approval_date,2024-03-15,Strategic Plan
+Strategic,BUSINESS,HR Strategy,hr_director_owner,Chief HR Officer,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,cultural_framework_id (PK),CULT-001,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,strategic_dna_code,HR.Culture-001,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,framework_statement,Inclusive Innovation Culture,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,core_values,Innovation,Inclusion,Excellence,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,implementation_phase,Phase 1,Strategic Plan
+Strategic,BUSINESS,Cultural Framework,success_metrics,Employee Satisfaction 90%,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,employee_value_proposition_id (PK),EVP-001,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,strategic_dna_code,HR.EVP-001,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,proposition_statement,Best Place to Work,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,unique_benefits,Remote Work,Learning Budget,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,career_growth,Clear Advancement Path,Strategic Plan
+Strategic,BUSINESS,Employee Value Proposition,compensation_philosophy,Market Competitive,Strategic Plan 
