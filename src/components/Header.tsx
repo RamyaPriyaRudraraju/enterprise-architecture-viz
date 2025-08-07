@@ -120,97 +120,97 @@ export const Header: React.FC = () => {
         // Headers
         ['Level', 'Layer', 'Entity', 'Attributes', 'Data Types', 'PK or FK', 'Sample Values', 'FK Integration'],
         
-        // Strategic Level - Enterprise Vision
-        ['1', 'Strategic', 'Enterprise Vision', 'id', 'string', 'PK', '1', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'name', 'string', '', 'Enterprise Vision', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'description', 'text', '', 'Global Enterprise Vision for Digital Transformation', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'created_date', 'date', '', '2024-01-01', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'updated_timestamp', 'datetime', '', '2024-01-01 10:30:00', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'is_active', 'boolean', '', 'true', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'budget_amount', 'decimal', '', '1000000.00', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'priority_level', 'integer', '', '1', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'tags', 'MultiValue', '', 'Strategic,Digital,Transformation', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'config_data', 'json', '', '{"theme":"modern","version":"2.0"}', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'logo_file', 'file', '', '/assets/logo.png', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'profile_image', 'image', '', 'profile.jpg', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'binary_data', 'binary', '', 'base64_encoded_data', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'location_coords', 'location', '', '40.7128,-74.0060', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'xml_config', 'xml', '', '<config><theme>modern</theme></config>', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'external_link', 'reference', '', 'https://company.com/vision', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'unique_id', 'uuid', '', '550e8400-e29b-41d4-a716-446655440000', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'features_list', 'Array', '', '["feature1","feature2","feature3"]', ''],
-        ['1', 'Strategic', 'Enterprise Vision', 'complex_config', 'Object', '', '{"nested":{"key":"value"}}', ''],
+        // Strategic Level - Enterprise Vision (20 attributes with all 19 data types)
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'id', 'string', 'PK', '1', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'name', 'string', '', 'Enterprise Vision', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'description', 'text', '', 'Global Enterprise Vision for Digital Transformation', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'updated_timestamp', 'datetime', '', '2024-01-01 10:30:00', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'is_active', 'boolean', '', 'true', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'budget_amount', 'decimal', '', '1000000.00', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'priority_level', 'integer', '', '1', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'tags', 'MultiValue', '', 'Strategic,Digital,Transformation', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'config_data', 'json', '', '{"theme":"modern","version":"2.0"}', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'logo_file', 'file', '', '/assets/logo.png', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'profile_image', 'image', '', 'profile.jpg', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'binary_data', 'binary', '', 'base64_encoded_data', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'location_coords', 'location', '', '40.7128,-74.0060', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'xml_config', 'xml', '', '<config><theme>modern</theme></config>', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'external_link', 'reference', '', 'https://company.com/vision', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'unique_id', 'uuid', '', '550e8400-e29b-41d4-a716-446655440000', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'features_list', 'Array', '', '["feature1","feature2","feature3"]', ''],
+        ['Strategic', 'Strategic', 'Enterprise Vision', 'complex_config', 'Object', '', '{"nested":{"key":"value"}}', ''],
         
         // Strategic Level - Enterprise Mission
-        ['2', 'Strategic', 'Enterprise Mission', 'id', 'string', 'PK', '2', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'name', 'string', '', 'Enterprise Mission', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'description', 'text', '', 'Core Enterprise Mission and Values', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'created_date', 'date', '', '2024-01-01', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'is_approved', 'boolean', '', 'true', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'budget', 'decimal', '', '500000.00', ''],
-        ['2', 'Strategic', 'Enterprise Mission', 'priority', 'integer', '', '2', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'id', 'string', 'PK', '2', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'name', 'string', '', 'Enterprise Mission', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'description', 'text', '', 'Core Enterprise Mission and Values', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'is_approved', 'boolean', '', 'true', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'budget', 'decimal', '', '500000.00', ''],
+        ['Strategic', 'Strategic', 'Enterprise Mission', 'priority', 'integer', '', '2', ''],
         
         // Tactical Level - Financial Strategy
-        ['3', 'Tactical', 'Financial Strategy', 'id', 'string', 'PK', '3', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'name', 'string', '', 'Financial Strategy', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'description', 'text', '', 'Financial Planning and Budget Management', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'budget_amount', 'decimal', '', '2000000.00', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'created_date', 'date', '', '2024-01-01', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'is_active', 'boolean', '', 'true', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'department_count', 'integer', '', '5', ''],
-        ['3', 'Tactical', 'Financial Strategy', 'owner', 'string', '', 'CFO', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'id', 'string', 'PK', '3', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'name', 'string', '', 'Financial Strategy', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'description', 'text', '', 'Financial Planning and Budget Management', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'budget_amount', 'decimal', '', '2000000.00', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'is_active', 'boolean', '', 'true', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'department_count', 'integer', '', '5', ''],
+        ['Tactical', 'Tactical', 'Financial Strategy', 'owner', 'string', '', 'CFO', ''],
         
         // Tactical Level - HR Strategy
-        ['4', 'Tactical', 'HR Strategy', 'id', 'string', 'PK', '4', ''],
-        ['4', 'Tactical', 'HR Strategy', 'name', 'string', '', 'HR Strategy', ''],
-        ['4', 'Tactical', 'HR Strategy', 'description', 'text', '', 'Human Resources and Talent Management', ''],
-        ['4', 'Tactical', 'HR Strategy', 'employee_count', 'integer', '', '150', ''],
-        ['4', 'Tactical', 'HR Strategy', 'budget', 'decimal', '', '800000.00', ''],
-        ['4', 'Tactical', 'HR Strategy', 'is_active', 'boolean', '', 'true', ''],
-        ['4', 'Tactical', 'HR Strategy', 'created_date', 'date', '', '2024-01-01', ''],
-        ['4', 'Tactical', 'HR Strategy', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['4', 'Tactical', 'HR Strategy', 'owner', 'string', '', 'CHRO', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'id', 'string', 'PK', '4', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'name', 'string', '', 'HR Strategy', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'description', 'text', '', 'Human Resources and Talent Management', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'employee_count', 'integer', '', '150', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'budget', 'decimal', '', '800000.00', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'is_active', 'boolean', '', 'true', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Tactical', 'Tactical', 'HR Strategy', 'owner', 'string', '', 'CHRO', ''],
         
         // Operational Level - Customer Management
-        ['5', 'Operational', 'Customer Management', 'id', 'string', 'PK', '5', ''],
-        ['5', 'Operational', 'Customer Management', 'name', 'string', '', 'Customer Management', ''],
-        ['5', 'Operational', 'Customer Management', 'description', 'text', '', 'Customer Relationship Management System', ''],
-        ['5', 'Operational', 'Customer Management', 'customer_id', 'string', 'FK', 'CUST001', 'Customer Database'],
-        ['5', 'Operational', 'Customer Management', 'contact_info', 'string', '', 'john.doe@company.com', ''],
-        ['5', 'Operational', 'Customer Management', 'created_date', 'date', '', '2024-01-01', ''],
-        ['5', 'Operational', 'Customer Management', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['5', 'Operational', 'Customer Management', 'is_active', 'boolean', '', 'true', ''],
-        ['5', 'Operational', 'Customer Management', 'order_count', 'integer', '', '25', ''],
-        ['5', 'Operational', 'Customer Management', 'total_revenue', 'decimal', '', '125000.00', ''],
-        ['5', 'Operational', 'Customer Management', 'owner', 'string', '', 'Sales Manager', ''],
+        ['Operational', 'Operational', 'Customer Management', 'id', 'string', 'PK', '5', ''],
+        ['Operational', 'Operational', 'Customer Management', 'name', 'string', '', 'Customer Management', ''],
+        ['Operational', 'Operational', 'Customer Management', 'description', 'text', '', 'Customer Relationship Management System', ''],
+        ['Operational', 'Operational', 'Customer Management', 'customer_id', 'string', 'FK', 'CUST001', 'Customer Database'],
+        ['Operational', 'Operational', 'Customer Management', 'contact_info', 'string', '', 'john.doe@company.com', ''],
+        ['Operational', 'Operational', 'Customer Management', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Operational', 'Operational', 'Customer Management', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Operational', 'Operational', 'Customer Management', 'is_active', 'boolean', '', 'true', ''],
+        ['Operational', 'Operational', 'Customer Management', 'order_count', 'integer', '', '25', ''],
+        ['Operational', 'Operational', 'Customer Management', 'total_revenue', 'decimal', '', '125000.00', ''],
+        ['Operational', 'Operational', 'Customer Management', 'owner', 'string', '', 'Sales Manager', ''],
         
         // Operational Level - Customer Database
-        ['6', 'Operational', 'Customer Database', 'id', 'string', 'PK', '6', ''],
-        ['6', 'Operational', 'Customer Database', 'name', 'string', '', 'Customer Database', ''],
-        ['6', 'Operational', 'Customer Database', 'description', 'text', '', 'Customer Data Storage and Management', ''],
-        ['6', 'Operational', 'Customer Database', 'customer_id', 'string', 'PK', 'CUST001', ''],
-        ['6', 'Operational', 'Customer Database', 'customer_name', 'string', '', 'John Doe', ''],
-        ['6', 'Operational', 'Customer Database', 'email', 'string', '', 'john.doe@company.com', ''],
-        ['6', 'Operational', 'Customer Database', 'phone', 'string', '', '+1-555-0123', ''],
-        ['6', 'Operational', 'Customer Database', 'created_date', 'date', '', '2024-01-01', ''],
-        ['6', 'Operational', 'Customer Database', 'status', 'Enum', '', 'ACTIVE', ''],
-        ['6', 'Operational', 'Customer Database', 'is_active', 'boolean', '', 'true', ''],
-        ['6', 'Operational', 'Customer Database', 'order_count', 'integer', '', '15', ''],
-        ['6', 'Operational', 'Customer Database', 'total_spent', 'decimal', '', '2500.75', ''],
-        ['6', 'Operational', 'Customer Database', 'preferences', 'json', '', '{"newsletter":true,"marketing":false}', ''],
-        ['6', 'Operational', 'Customer Database', 'profile_image', 'image', '', 'profile.jpg', ''],
-        ['6', 'Operational', 'Customer Database', 'unique_id', 'uuid', '', '550e8400-e29b-41d4-a716-446655440001', ''],
-        ['6', 'Operational', 'Customer Database', 'tags', 'MultiValue', '', 'VIP,Customer,Active', ''],
-        ['6', 'Operational', 'Customer Database', 'location', 'location', '', '40.7128,-74.0060', ''],
-        ['6', 'Operational', 'Customer Database', 'external_profile', 'reference', '', 'https://linkedin.com/johndoe', ''],
-        ['6', 'Operational', 'Customer Database', 'documents', 'Array', '', '["contract.pdf","invoice.pdf"]', ''],
-        ['6', 'Operational', 'Customer Database', 'complex_data', 'Object', '', '{"history":{"last_order":"2024-01-15"}}', ''],
-        ['6', 'Operational', 'Customer Database', 'xml_data', 'xml', '', '<customer><type>VIP</type></customer>', ''],
-        ['6', 'Operational', 'Customer Database', 'binary_file', 'file', '', '/documents/contract.pdf', ''],
-        ['6', 'Operational', 'Customer Database', 'binary_content', 'binary', '', 'base64_encoded_pdf', '']
+        ['Operational', 'Operational', 'Customer Database', 'id', 'string', 'PK', '6', ''],
+        ['Operational', 'Operational', 'Customer Database', 'name', 'string', '', 'Customer Database', ''],
+        ['Operational', 'Operational', 'Customer Database', 'description', 'text', '', 'Customer Data Storage and Management', ''],
+        ['Operational', 'Operational', 'Customer Database', 'customer_id', 'string', 'PK', 'CUST001', ''],
+        ['Operational', 'Operational', 'Customer Database', 'customer_name', 'string', '', 'John Doe', ''],
+        ['Operational', 'Operational', 'Customer Database', 'email', 'string', '', 'john.doe@company.com', ''],
+        ['Operational', 'Operational', 'Customer Database', 'phone', 'string', '', '+1-555-0123', ''],
+        ['Operational', 'Operational', 'Customer Database', 'created_date', 'date', '', '2024-01-01', ''],
+        ['Operational', 'Operational', 'Customer Database', 'status', 'Enum', '', 'ACTIVE', ''],
+        ['Operational', 'Operational', 'Customer Database', 'is_active', 'boolean', '', 'true', ''],
+        ['Operational', 'Operational', 'Customer Database', 'order_count', 'integer', '', '15', ''],
+        ['Operational', 'Operational', 'Customer Database', 'total_spent', 'decimal', '', '2500.75', ''],
+        ['Operational', 'Operational', 'Customer Database', 'preferences', 'json', '', '{"newsletter":true,"marketing":false}', ''],
+        ['Operational', 'Operational', 'Customer Database', 'profile_image', 'image', '', 'profile.jpg', ''],
+        ['Operational', 'Operational', 'Customer Database', 'unique_id', 'uuid', '', '550e8400-e29b-41d4-a716-446655440001', ''],
+        ['Operational', 'Operational', 'Customer Database', 'tags', 'MultiValue', '', 'VIP,Customer,Active', ''],
+        ['Operational', 'Operational', 'Customer Database', 'location', 'location', '', '40.7128,-74.0060', ''],
+        ['Operational', 'Operational', 'Customer Database', 'external_profile', 'reference', '', 'https://linkedin.com/johndoe', ''],
+        ['Operational', 'Operational', 'Customer Database', 'documents', 'Array', '', '["contract.pdf","invoice.pdf"]', ''],
+        ['Operational', 'Operational', 'Customer Database', 'complex_data', 'Object', '', '{"history":{"last_order":"2024-01-15"}}', ''],
+        ['Operational', 'Operational', 'Customer Database', 'xml_data', 'xml', '', '<customer><type>VIP</type></customer>', ''],
+        ['Operational', 'Operational', 'Customer Database', 'binary_file', 'file', '', '/documents/contract.pdf', ''],
+        ['Operational', 'Operational', 'Customer Database', 'binary_content', 'binary', '', 'base64_encoded_pdf', '']
       ];
 
       // Create workbook and worksheet
@@ -238,6 +238,8 @@ export const Header: React.FC = () => {
       ];
 
       // Create data validation for Data Types column
+      // Note: XLSX.js has limitations with data validation in browser environments
+      // The validation is set up correctly but may not render dropdowns in all Excel versions
       worksheet['!dataValidations'] = [
         {
           sqref: 'E2:E1000', // Apply to Data Types column (E) from row 2 onwards
@@ -249,9 +251,18 @@ export const Header: React.FC = () => {
           error: 'Please select a valid data type from the dropdown list.',
           showInputMessage: true,
           promptTitle: 'Data Type Selection',
-          prompt: 'Select one of the 19 supported data types from the dropdown.'
+          prompt: 'Select one of the 19 supported data types from the dropdown.',
+          showDropDown: true
         }
       ];
+      
+      // Alternative approach: Add a comment to the header explaining the data types
+      if (!worksheet['E1']) worksheet['E1'] = {};
+      worksheet['E1'].c = [{
+        a: 'System',
+        t: `Available Data Types: ${dataTypes.join(', ')}`,
+        h: false
+      }];
 
       // Add the worksheet to workbook
       XLSX.utils.book_append_sheet(workbook, worksheet, 'Enterprise Architecture Template');
@@ -281,15 +292,25 @@ export const Header: React.FC = () => {
     // Fallback CSV function for when Excel generation fails
     const sampleData = [
       ['Level', 'Layer', 'Entity', 'Attributes', 'Data Types', 'PK or FK', 'Sample Values', 'FK Integration'],
-      ['1', 'Strategic', 'Enterprise Vision', 'id', 'string', 'PK', '1', ''],
-      ['1', 'Strategic', 'Enterprise Vision', 'name', 'string', '', 'Enterprise Vision', ''],
-      ['1', 'Strategic', 'Enterprise Vision', 'description', 'text', '', 'Global Enterprise Vision', ''],
-      ['2', 'Strategic', 'Enterprise Mission', 'id', 'string', 'PK', '2', ''],
-      ['2', 'Strategic', 'Enterprise Mission', 'name', 'string', '', 'Enterprise Mission', ''],
-      ['3', 'Tactical', 'Financial Strategy', 'id', 'string', 'PK', '3', ''],
-      ['3', 'Tactical', 'Financial Strategy', 'budget', 'decimal', '', '1000000.00', ''],
-      ['4', 'Operational', 'Customer Management', 'id', 'string', 'PK', '4', ''],
-      ['4', 'Operational', 'Customer Management', 'customer_id', 'string', 'FK', 'CUST001', 'Customer Database']
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'id', 'string', 'PK', '1', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'name', 'string', '', 'Enterprise Vision', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'description', 'text', '', 'Global Enterprise Vision', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'created_date', 'date', '', '2024-01-01', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'status', 'Enum', '', 'ACTIVE', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'is_active', 'boolean', '', 'true', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'budget_amount', 'decimal', '', '1000000.00', ''],
+      ['Strategic', 'Strategic', 'Enterprise Vision', 'priority_level', 'integer', '', '1', ''],
+      ['Strategic', 'Strategic', 'Enterprise Mission', 'id', 'string', 'PK', '2', ''],
+      ['Strategic', 'Strategic', 'Enterprise Mission', 'name', 'string', '', 'Enterprise Mission', ''],
+      ['Strategic', 'Strategic', 'Enterprise Mission', 'description', 'text', '', 'Core Enterprise Mission and Values', ''],
+      ['Tactical', 'Tactical', 'Financial Strategy', 'id', 'string', 'PK', '3', ''],
+      ['Tactical', 'Tactical', 'Financial Strategy', 'name', 'string', '', 'Financial Strategy', ''],
+      ['Tactical', 'Tactical', 'Financial Strategy', 'budget', 'decimal', '', '1000000.00', ''],
+      ['Tactical', 'Tactical', 'Financial Strategy', 'status', 'Enum', '', 'ACTIVE', ''],
+      ['Operational', 'Operational', 'Customer Management', 'id', 'string', 'PK', '4', ''],
+      ['Operational', 'Operational', 'Customer Management', 'name', 'string', '', 'Customer Management', ''],
+      ['Operational', 'Operational', 'Customer Management', 'customer_id', 'string', 'FK', 'CUST001', 'Customer Database'],
+      ['Operational', 'Operational', 'Customer Management', 'status', 'Enum', '', 'ACTIVE', '']
     ];
 
     const csvContent = sampleData.map(row => row.join(',')).join('\n');
